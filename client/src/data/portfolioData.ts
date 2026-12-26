@@ -61,7 +61,7 @@ export const ABOUT = {
 
 /* ───────────── 5. SOCIAL LINKS (footer) ───────────── */
 export const SOCIALS = [
-  { id: 'github', label: 'GitHub', href: 'https://github.com/balaji842' },
+  { id: 'github', label: 'GitHub', href: 'https://github.com/Balaji-Software-Developer' },
   { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/balaji-software-developer/' },
 ] as const;
 
