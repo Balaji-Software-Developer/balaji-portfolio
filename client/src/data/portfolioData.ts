@@ -8,7 +8,7 @@
 /* ───────────── 1. BASIC INFO ───────────── */
 export const SITE = {
   name: 'Balaji', // shown in navbar, footer, hero, about
-  pageTitle: 'Balaji S – Software Developer & Data Analyst', // browser tab title
+  pageTitle: 'Balaji S | Developer & Data Analyst', // browser tab title
   role: 'Software Developer & Data Analyst', // footer subtitle
   email: 'balaji.connect.in@gmail.com',
   // digits only, with country code, no + or spaces
