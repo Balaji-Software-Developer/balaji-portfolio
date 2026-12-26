@@ -1,0 +1,16 @@
+{
+  "name": "balaji-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Balaji S – 3D portfolio (React + Three.js client, Node.js + Express server)",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server",
+    "dev": "concurrently -k -n client,server -c red,gray \"cd client && node node_modules/vite/bin/vite.js\" \"cd server && node --watch index.js\"",
+    "build": "npm run build --prefix client",
+    "build:single": "npm run build:single --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "9.1.2"
+  }
+}

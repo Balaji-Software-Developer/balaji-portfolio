@@ -1,0 +1,7 @@
+{
+  "some.existing.setting": true,
+  "css.lint.unknownAtRules": "ignore",
+  "files.associations": {
+    "*.css": "tailwindcss"
+  }
+}

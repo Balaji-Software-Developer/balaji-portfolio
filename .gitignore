@@ -1,0 +1,9 @@
+node_modules
+client/dist
+client/dist-single
+server/data/messages.json
+.env
+*.log
+vite.config.ts.timestamp-*
+.vscode/*
+!.vscode/settings.json
